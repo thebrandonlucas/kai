@@ -1,0 +1,3 @@
+description = "Kai plugin for `kai sbom`: builds and checks SPDX and CycloneDX SBOMs of a project's releases"
+tags = ["kai", "sbom", "spdx", "cyclonedx", "supply-chain", "nix", "security"]
+license = "UPL-1.0"

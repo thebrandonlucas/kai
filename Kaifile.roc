@@ -111,6 +111,7 @@ seed =
 
 # Runs script to fill stage/ and add packages, and bundles stage/:
 # bundle/ holds <hash>.tar.zst, and that unpacked as <hash>/.
+# Metadata is included in package.toml.
 bundle = |script|
 	seed
 		.concat("mkdir stage bundle\n")
@@ -133,7 +134,7 @@ platform_script =
 	\\(cd platform && zig build --release)
 	\\(cd platform/targets && sha256sum --quiet -c x64musl.sha256 arm64musl.sha256)
 	\\mkdir stage/targets
-	\\cp platform/*.roc stage/
+	\\cp platform/*.roc platform/package.toml stage/
 	\\cp -R platform/targets/*/ stage/targets/
 
 # Fails unless file $1 has $2, and replaces it with $3.
