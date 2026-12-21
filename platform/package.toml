@@ -1,0 +1,3 @@
+description = "Kai's plugin platform: a Kaifile.roc lists plugins as pure configuration, and the platform turns them into help and plans for kai"
+tags = ["kai", "nix", "guix", "plugins", "configuration", "reproducibility", "determinate"]
+license = "UPL-1.0"

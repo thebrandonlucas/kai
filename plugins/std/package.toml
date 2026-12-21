@@ -1,0 +1,3 @@
+description = "Kai's standard plugin: declare environments, shells, tasks, builds and workflows in a Kaifile, with Nix and direct-run backends"
+tags = ["kai", "nix", "environments", "shells", "tasks", "builds", "workflows", "reproducibility"]
+license = "UPL-1.0"

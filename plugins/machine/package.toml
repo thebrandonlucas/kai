@@ -1,0 +1,3 @@
+description = "Declare machines in a Kaifile: builds a NixOS configuration and applies it, with typed services and encrypted secrets"
+tags = ["kai", "nixos", "nix", "machines", "deployment", "secrets", "services"]
+license = "UPL-1.0"
